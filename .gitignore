@@ -7,8 +7,6 @@ tests/
 env/
 .DS_Store
 
-# for now...
-data/
 
 frontend/node_modules
 .env
