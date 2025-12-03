@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+backend/app/__pycache__/
+backend/app/services/__pycache__/
+backend/app/utils/__pycache__/
+tests/
+env/
+.DS_Store
+
+# for now...
+data/
+
+frontend/node_modules
+.env
